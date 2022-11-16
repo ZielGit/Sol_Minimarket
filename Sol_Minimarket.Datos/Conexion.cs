@@ -19,9 +19,9 @@ namespace Sol_Minimarket.Datos
         private Conexion()
         {
             this.Base = "BD_MINIMARKET";
-            this.Servidor = "MKLVR-LAPTOP\\SQLEXPRESS";
-            this.Usuario = "sistemas";
-            this.Clave = "soporte";
+            this.Servidor = "localhost\\SQLEXPRESS";
+            this.Usuario = "sa";
+            this.Clave = "";
             this.Seguridad = false;
         }
 
