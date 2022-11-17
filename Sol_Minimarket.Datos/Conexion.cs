@@ -19,9 +19,9 @@ namespace Sol_Minimarket.Datos
         private Conexion()
         {
             this.Base = "BD_MINIMARKET";
-            this.Servidor = "localhost\\SQLEXPRESS";
+            this.Servidor = "localhost";
             this.Usuario = "sa";
-            this.Clave = "";
+            this.Clave = "TU_PASSWORD_SA";
             this.Seguridad = false;
         }
 
