@@ -82,7 +82,6 @@ namespace Sol_Minimarket.Presentacion
                 Txt_cargo_us.Text = Convert.ToString(Dgv_principal.CurrentRow.Cells["cargo_us"].Value);
                 Chk_admin.Checked= Convert.ToBoolean(Dgv_principal.CurrentRow.Cells["admin"].Value);
             }
-           
         }
         #endregion
 
@@ -146,7 +145,6 @@ namespace Sol_Minimarket.Presentacion
                     }
                 }
             }
-           
         }
 
         private void Btn_nuevo_Click(object sender, EventArgs e)
@@ -168,7 +166,6 @@ namespace Sol_Minimarket.Presentacion
 
             Tbc_principal.SelectedIndex = 1;
             Txt_login_us.Focus();
-            
         }
 
         private void Btn_actualizar_Click(object sender, EventArgs e)
@@ -214,7 +211,6 @@ namespace Sol_Minimarket.Presentacion
             this.Selecciona_item();
             this.Estado_Botonesprocesos(false);
             Tbc_principal.SelectedIndex = 1; 
-            
         }
 
         private void Btn_retornar_Click(object sender, EventArgs e)
@@ -247,11 +243,7 @@ namespace Sol_Minimarket.Presentacion
                         MessageBox.Show("Registro Eliminado", "Aviso del Sistema", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                     }
                 }
-
-                
-               
             }
-
         }
 
         private void Btn_buscar_Click(object sender, EventArgs e)
@@ -261,9 +253,9 @@ namespace Sol_Minimarket.Presentacion
 
         private void Btn_reporte_Click(object sender, EventArgs e)
         {
-           // Reportes.Frm_Rpt_Unidades_Medidas oRpt3 = new Reportes.Frm_Rpt_Unidades_Medidas();
-           // oRpt3.txt_p1.Text = Txt_buscar.Text;
-           // oRpt3.ShowDialog();
+            Reportes.Frm_Rpt_Usuarios oRpt_us = new Reportes.Frm_Rpt_Usuarios();
+            oRpt_us.txt_p1.Text = Txt_buscar.Text;
+            oRpt_us.ShowDialog();
         }
 
         private void Btn_salir_Click(object sender, EventArgs e)

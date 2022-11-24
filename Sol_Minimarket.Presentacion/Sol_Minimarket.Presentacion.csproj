@@ -293,6 +293,12 @@
     <Compile Include="Reportes\Frm_Rpt_Unidades_Medidas.Designer.cs">
       <DependentUpon>Frm_Rpt_Unidades_Medidas.cs</DependentUpon>
     </Compile>
+    <Compile Include="Reportes\Frm_Rpt_Usuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Frm_Rpt_Usuarios.Designer.cs">
+      <DependentUpon>Frm_Rpt_Usuarios.cs</DependentUpon>
+    </Compile>
     <Compile Include="Reportes_Consolidado\DataSet_Reportes_Consolidado.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -449,6 +455,9 @@
     <EmbeddedResource Include="Reportes\Frm_Rpt_Unidades_Medidas.resx">
       <DependentUpon>Frm_Rpt_Unidades_Medidas.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Frm_Rpt_Usuarios.resx">
+      <DependentUpon>Frm_Rpt_Usuarios.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Reportes\Rpt_Almacenes.rdlc" />
     <EmbeddedResource Include="Reportes\Rpt_Categorias.rdlc" />
     <EmbeddedResource Include="Reportes\Rpt_Clientes.rdlc" />
@@ -463,6 +472,7 @@
     <EmbeddedResource Include="Reportes\Rpt_Rubros.rdlc" />
     <EmbeddedResource Include="Reportes\Rpt_Salida_Productos.rdlc" />
     <EmbeddedResource Include="Reportes\Rpt_Unidades_Medidas.rdlc" />
+    <EmbeddedResource Include="Reportes\Rpt_Usuarios.rdlc" />
     <EmbeddedResource Include="Reportes_Consolidado\Frm_Reporte_Ingreso_AcumuladoxProducto.resx">
       <DependentUpon>Frm_Reporte_Ingreso_AcumuladoxProducto.cs</DependentUpon>
     </EmbeddedResource>
